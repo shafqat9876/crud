@@ -100,7 +100,7 @@ const AssetsStore = () => {
           </div>
         ))}
       </div>
-    </div>
+  </div>
   );
 };
 
